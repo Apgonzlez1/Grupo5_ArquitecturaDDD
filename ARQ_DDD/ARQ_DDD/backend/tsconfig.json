@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    /* === CONFIGURACIÓN BÁSICA DE COMPILACIÓN === */
+    "target": "ES2020",                    /* Compila a una versión moderna de JS. */
+    "module": "CommonJS",                  /* Usa CommonJS para compatibilidad con Node y ts-node-dev. */
+    "rootDir": "./src",                    /* Carpeta de código fuente. */
+    "outDir": "./dist",                    /* Carpeta de salida compilada. */
+    "esModuleInterop": true,               /* Permite usar import default con módulos CommonJS. */
+    "forceConsistentCasingInFileNames": true,
+
+    /* === CHEQUEO DE TIPOS === */
+    "strict": true,                        /* Habilita todas las comprobaciones estrictas. */
+    "skipLibCheck": true,                  /* Omite chequeo de tipos en dependencias. */
+
+    /* === MAPAS Y DEPURACIÓN === */
+    "sourceMap": true,                     /* Genera archivos .map para depuración. */
+
+    /* === INTEGRACIÓN CON NODE === */
+    "moduleResolution": "node",            /* Usa resolución de módulos estilo Node.js. */
+    "resolveJsonModule": true,             /* Permite importar archivos .json. */
+    "types": ["node"],                     /* Incluye tipos de Node.js. */
+
+    /* === OTROS === */
+    "declaration": false                   /* No genera archivos .d.ts (no necesarios para backend). */
+  },
+  "include": ["src"],                      /* Compila solo el código fuente. */
+  "exclude": ["node_modules", "dist"]      /* Ignora dependencias y build. */
+}

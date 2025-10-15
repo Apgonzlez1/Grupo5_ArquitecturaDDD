@@ -1,0 +1,127 @@
+/* 🎨 Estilos generales */
+#root {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: var(--font-main);
+  background: linear-gradient(180deg, #f8faff 0%, #eef3fb 100%);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-align: center;
+  animation: fadeIn 0.5s ease forwards;
+}
+
+/* 🌐 Título principal */
+h1 {
+  font-size: 2.4rem;
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-bottom: 1.8rem;
+}
+
+h1::before {
+  content: "🧩";
+  font-size: 2.6rem;
+}
+
+/* 🧭 Tabs de navegación */
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.tabs button {
+  padding: 10px 22px;
+  border: none;
+  background: #e0e7ff;
+  color: var(--color-primary);
+  font-weight: 600;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: all 0.25s ease-in-out;
+  box-shadow: var(--shadow);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 1rem;
+}
+
+.tabs button:hover {
+  background: #c7d2fe;
+  transform: translateY(-2px);
+}
+
+.tabs button.active {
+  background: var(--color-primary);
+  color: white;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.4);
+}
+
+/* 🧱 Contenedor general */
+.app-container {
+  padding: 25px;
+  text-align: center;
+}
+
+/* 🪄 Contenedores de vistas */
+.view-container {
+  background: white;
+  padding: 25px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.view-container:hover {
+  transform: scale(1.01);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* 🧾 Títulos de vistas */
+.view-container h2 {
+  font-size: 1.6rem;
+  color: #1e40af;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* ✨ Tablas o listas */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 0.95rem;
+}
+
+.table th, .table td {
+  padding: 10px;
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+}
+
+.table th {
+  background: #f1f5f9;
+  color: #1e293b;
+  font-weight: 700;
+}
+
+/* 🧩 Animaciones */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
